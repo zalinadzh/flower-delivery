@@ -61,7 +61,7 @@ body {
  }
 
  .about td:last-child {
-    padding-top: 100px;
+    padding-top: 50px;
  }
  
  
@@ -74,3 +74,22 @@ body {
     vertical-align: top;
     padding: 60px;
  }
+
+
+@media screen and (max-width: 600px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+        width: 100%; !important
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+td { box-sizing: border-box;
+     padding: 10px 20px !important;
+     text-align: center;
+}
+    
+}
