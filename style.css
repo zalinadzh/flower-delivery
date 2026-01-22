@@ -86,10 +86,23 @@ body {
         width: 100%;
         height: auto;
         object-fit: contain;
+        
     }
 td { box-sizing: border-box;
      padding: 10px 20px !important;
      text-align: center;
 }
+    
+}
+
+.buy-button {
+    
+    background-color: #c42788;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
     
 }
